@@ -158,13 +158,13 @@ const Services = () => {
                             <Grid size={{ xs: 12, md: 4 }} key={idx}>
                                 <Card sx={{ p: 3, borderRadius: 3, bgcolor: "rgba(255,255,255,0.1)" }}>
                                     <Box sx={{ display: "flex", alignItems: "center", mb: 2 }}>
-                                        <CalendarToday sx={{ mr: 2 }} />
-                                        <Typography variant="h6" fontWeight="bold">{event.date}</Typography>
+                                        <CalendarToday sx={{ mr: 2, color: '#fff' }} />
+                                        <Typography variant="h6" fontWeight="bold" color='#fff'>{event.date}</Typography>
                                     </Box>
-                                    <Typography variant="h5" sx={{ mb: 1 }}>{event.title}</Typography>
+                                    <Typography variant="h5" sx={{ mb: 1, color: '#fff' }}>{event.title}</Typography>
                                     <Box sx={{ display: "flex", alignItems: "center" }}>
-                                        <AccessTime sx={{ mr: 1, fontSize: "small" }} />
-                                        <Typography>{event.time}</Typography>
+                                        <AccessTime sx={{ mr: 1, fontSize: "small", color: '#fff' }} />
+                                        <Typography color='#fff'>{event.time}</Typography>
                                     </Box>
                                 </Card>
                             </Grid>

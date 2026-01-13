@@ -5,6 +5,7 @@ import {
     Grid,
     Card,
     CardContent,
+    Stack,
 } from "@mui/material";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
@@ -540,56 +541,71 @@ const Home = () => {
                 </AnimatedSection>
 
                 <AnimatedSection variant={staggerContainer} delay={0.2}>
-                    <Box sx={{ mt: 4, maxWidth: 500, mx: "auto", position: "relative" }}>
-                        <motion.div
-                            variants={fadeInUp}
-                            whileHover={{ scale: 1.05 }}
-                            style={{ marginBottom: 20 }}
+                    <Box sx={{ mt: 4, maxWidth: 900, mx: "auto", position: "relative" }}>
+                        <Stack
+                            direction={{ xs: "column", md: "row" }}   // xs = column, md+ = row
+                            spacing={3}
+                            justifyContent="center"
+                            alignItems="stretch"
                         >
-                            <Card
-                                sx={{
-                                    py: 3,
-                                    borderRadius: 3,
-                                    backgroundColor: "rgba(255,255,255,0.9)",
-                                    boxShadow: "0 5px 20px rgba(0,0,0,0.08)"
-                                }}
+                            {/* Morning Darshan */}
+                            <motion.div
+                                variants={fadeInUp}
+                                whileHover={{ scale: 1.05 }}
+                                style={{ width: "100%" }}
                             >
-                                <Typography variant="h5" color="primary" fontWeight="bold">
-                                    Morning Darshan
-                                </Typography>
-                                <Typography variant="h6" sx={{ mt: 1 }}>
-                                    6:00 AM – 12:00 PM
-                                </Typography>
-                                <Typography color="text.secondary" sx={{ mt: 1 }}>
-                                    Aarti at 7:00 AM & 11:30 AM
-                                </Typography>
-                            </Card>
-                        </motion.div>
+                                <Card
+                                    sx={{
+                                        py: 3,
+                                        px: 3,
+                                        borderRadius: 3,
+                                        backgroundColor: "rgba(255,255,255,0.9)",
+                                        boxShadow: "0 5px 20px rgba(0,0,0,0.08)",
+                                        width: "100%",               // xs = 12
+                                    }}
+                                >
+                                    <Typography variant="h5" color="primary" fontWeight="bold">
+                                        Morning Darshan
+                                    </Typography>
+                                    <Typography variant="h6" sx={{ mt: 1 }}>
+                                        6:00 AM – 12:00 PM
+                                    </Typography>
+                                    <Typography color="text.secondary" sx={{ mt: 1 }}>
+                                        Aarti at 7:00 AM & 11:30 AM
+                                    </Typography>
+                                </Card>
+                            </motion.div>
 
-                        <motion.div
-                            variants={fadeInUp}
-                            whileHover={{ scale: 1.05 }}
-                        >
-                            <Card
-                                sx={{
-                                    py: 3,
-                                    borderRadius: 3,
-                                    backgroundColor: "rgba(255,255,255,0.9)",
-                                    boxShadow: "0 5px 20px rgba(0,0,0,0.08)"
-                                }}
+                            {/* Evening Darshan */}
+                            <motion.div
+                                variants={fadeInUp}
+                                whileHover={{ scale: 1.05 }}
+                                style={{ width: "100%" }}
                             >
-                                <Typography variant="h5" color="primary" fontWeight="bold">
-                                    Evening Darshan
-                                </Typography>
-                                <Typography variant="h6" sx={{ mt: 1 }}>
-                                    4:00 PM – 9:00 PM
-                                </Typography>
-                                <Typography color="text.secondary" sx={{ mt: 1 }}>
-                                    Aarti at 6:30 PM & 8:30 PM
-                                </Typography>
-                            </Card>
-                        </motion.div>
+                                <Card
+                                    sx={{
+                                        py: 3,
+                                        px: 3,
+                                        borderRadius: 3,
+                                        backgroundColor: "rgba(255,255,255,0.9)",
+                                        boxShadow: "0 5px 20px rgba(0,0,0,0.08)",
+                                        width: "100%",               // xs = 12
+                                    }}
+                                >
+                                    <Typography variant="h5" color="primary" fontWeight="bold">
+                                        Evening Darshan
+                                    </Typography>
+                                    <Typography variant="h6" sx={{ mt: 1 }}>
+                                        4:00 PM – 9:00 PM
+                                    </Typography>
+                                    <Typography color="text.secondary" sx={{ mt: 1 }}>
+                                        Aarti at 6:30 PM & 8:30 PM
+                                    </Typography>
+                                </Card>
+                            </motion.div>
+                        </Stack>
                     </Box>
+
                 </AnimatedSection>
 
                 <AnimatedSection variant={fadeInUp} delay={0.4}>

@@ -390,7 +390,7 @@ const Accommodation = () => {
                                         borderRadius: 3
                                     }}
                                 >
-                                    <Typography variant="h5" fontWeight="bold" sx={{ mb: 3 }}>
+                                    <Typography variant="h5" fontWeight="bold" sx={{ mb: 3, color: '#fff' }}>
                                         Stay Policies
                                     </Typography>
                                     <List>
@@ -401,7 +401,7 @@ const Accommodation = () => {
                                                 </ListItemIcon>
                                                 <ListItemText
                                                     primary={policy}
-                                                    primaryTypographyProps={{ variant: 'body2' }}
+                                                    primaryTypographyProps={{ variant: 'body2', color: '#fff' }}
                                                 />
                                             </ListItem>
                                         ))}
