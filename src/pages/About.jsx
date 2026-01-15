@@ -16,10 +16,9 @@ import {
 import {
     motion,
     useInView,
-    useAnimation,
-    AnimatePresence
+    useAnimation
 } from "framer-motion";
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect } from "react";
 import mandir3 from "../assets/mandir3.jpg";
 import {
     TempleBuddhist as TempleIcon,
@@ -47,7 +46,7 @@ const fadeInUp = {
         y: 0,
         transition: {
             duration: 0.8,
-            ease: [0.22, 1, 0.36, 1] // Custom easing for smoothness
+            ease: [0.22, 1, 0.36, 1]
         }
     }
 };
@@ -137,8 +136,6 @@ const AnimatedSection = ({ children, variant = fadeInUp, delay = 0, threshold = 
 };
 
 const About = () => {
-    const [heroLoaded, setHeroLoaded] = useState(false);
-
     const teamMembers = [
         {
             name: "Pandit Ramesh Sharma",
@@ -171,19 +168,19 @@ const About = () => {
             icon: <PeaceIcon sx={{ fontSize: 40 }} />,
             title: "Spiritual Peace",
             desc: "A sanctuary for inner peace and meditation",
-            color: "#7B1E1E"
+            color: "#4A6FA5"
         },
         {
             icon: <VolunteerIcon sx={{ fontSize: 40 }} />,
             title: "Selfless Service",
             desc: "Dedicated to seva and community welfare",
-            color: "#9D2C2C"
+            color: "#3A7D34"
         },
         {
             icon: <CommunityIcon sx={{ fontSize: 40 }} />,
             title: "Unity",
             desc: "Bringing people together in devotion",
-            color: "#C44536"
+            color: "#F4B400"
         },
     ];
 
@@ -204,8 +201,8 @@ const About = () => {
                     background: `
                         linear-gradient(
                             135deg, 
-                            rgba(123, 30, 30, 0.95) 0%, 
-                            rgba(155, 50, 30, 0.85) 50%, 
+                            rgba(74, 111, 165, 0.95) 0%, 
+                            rgba(58, 125, 52, 0.85) 50%, 
                             rgba(244, 180, 0, 0.7) 100%
                         ),
                         url('https://images.unsplash.com/photo-1580137189272-c9379f8864fd?q=80&w=2070&auto=format&fit=crop')`,
@@ -441,8 +438,7 @@ const About = () => {
                                             px: 6,
                                             py: 2,
                                             fontSize: "1.2rem",
-                                            borderRadius: 50,
-                                            background: "linear-gradient(135deg, #F4B400 0%, #FFCA28 100%)",
+                                            borderRadius: 2,
                                             fontWeight: "bold"
                                         }}
                                     >
@@ -464,7 +460,7 @@ const About = () => {
                                             px: 6,
                                             py: 2,
                                             fontSize: "1.2rem",
-                                            borderRadius: 50,
+                                            borderRadius: 2,
                                             borderColor: "white",
                                             color: "white",
                                             "&:hover": {
@@ -508,7 +504,7 @@ const About = () => {
             </Box>
 
             {/* ================= ENHANCED OUR STORY SECTION ================= */}
-            <Box sx={{ py: { xs: 10, md: 15 }, backgroundColor: "#FFF9F0" }}>
+            <Box sx={{ py: { xs: 10, md: 15 }, backgroundColor: "#F8F9FA" }}>
                 <Container maxWidth="lg">
                     <AnimatedSection>
                         <Box sx={{ textAlign: "center", mb: 8 }}>
@@ -555,7 +551,6 @@ const About = () => {
                     </AnimatedSection>
 
                     <Grid container spacing={6} alignItems="center">
-
                         <Grid size={{ xs: 12 }}>
                             <AnimatedSection variant={slideInRight} delay={0.3}>
                                 <Box sx={{ pl: { md: 4 } }}>
@@ -599,7 +594,7 @@ const About = () => {
                                                             sx={{
                                                                 p: 2,
                                                                 borderRadius: 2,
-                                                                backgroundColor: "rgba(123, 30, 30, 0.05)",
+                                                                backgroundColor: "rgba(74, 111, 165, 0.05)",
                                                                 borderLeft: "4px solid",
                                                                 borderColor: "primary.main"
                                                             }}
@@ -611,7 +606,7 @@ const About = () => {
                                                             >
                                                                 {milestone.year}
                                                             </Typography>
-                                                            <Typography variant="body2" fontWeight="medium">
+                                                            <Typography variant="body2" fontWeight="medium" color="text.primary">
                                                                 {milestone.event}
                                                             </Typography>
                                                             <Typography variant="caption" color="text.secondary">
@@ -635,7 +630,7 @@ const About = () => {
                                             sx={{
                                                 px: 5,
                                                 py: 1.5,
-                                                borderRadius: 50,
+                                                borderRadius: 2,
                                                 fontSize: "1.1rem"
                                             }}
                                         >
@@ -652,7 +647,7 @@ const About = () => {
             {/* ================= ENHANCED VALUES SECTION ================= */}
             <Box sx={{
                 py: { xs: 10, md: 15 },
-                background: "linear-gradient(135deg, #7B1E1E 0%, #9D2C2C 100%)",
+                background: "linear-gradient(135deg, #4A6FA5 0%, #2A4A7A 100%)",
                 position: "relative",
                 overflow: "hidden"
             }}>
@@ -843,7 +838,7 @@ const About = () => {
             </Box>
 
             {/* ================= ENHANCED TEAM SECTION ================= */}
-            <Box sx={{ py: { xs: 10, md: 15 }, backgroundColor: "#FFF9F0" }}>
+            <Box sx={{ py: { xs: 10, md: 15 }, backgroundColor: "#F8F9FA" }}>
                 <Container maxWidth="lg">
                     <AnimatedSection>
                         <Box sx={{ textAlign: "center", mb: 8 }}>
@@ -859,7 +854,7 @@ const About = () => {
                                         mx: "auto",
                                         mb: 3,
                                         backgroundColor: "primary.main",
-                                        boxShadow: "0 15px 30px rgba(123, 30, 30, 0.3)"
+                                        boxShadow: "0 15px 30px rgba(74, 111, 165, 0.3)"
                                     }}
                                 >
                                     <GroupsIcon sx={{ fontSize: 50 }} />
@@ -914,7 +909,7 @@ const About = () => {
                                                 boxShadow: "0 20px 40px rgba(0,0,0,0.1)",
                                                 position: "relative",
                                                 overflow: "hidden",
-                                                border: "1px solid rgba(123, 30, 30, 0.1)"
+                                                border: "1px solid rgba(74, 111, 165, 0.1)"
                                             }}
                                         >
                                             {/* Hover effect background */}
@@ -928,7 +923,7 @@ const About = () => {
                                                     left: 0,
                                                     right: 0,
                                                     bottom: 0,
-                                                    background: "linear-gradient(135deg, rgba(123,30,30,0.05), rgba(244,180,0,0.05))",
+                                                    background: "linear-gradient(135deg, rgba(74, 111, 165, 0.05), rgba(244, 180, 0, 0.05))",
                                                     zIndex: 0
                                                 }}
                                             />
@@ -947,7 +942,7 @@ const About = () => {
                                                             border: "4px solid",
                                                             borderColor: "secondary.main",
                                                             backgroundColor: "primary.main",
-                                                            boxShadow: "0 15px 30px rgba(123, 30, 30, 0.3)"
+                                                            boxShadow: "0 15px 30px rgba(74, 111, 165, 0.3)"
                                                         }}
                                                     >
                                                         <Typography variant="h2" sx={{ color: "white" }}>
@@ -1067,7 +1062,7 @@ const About = () => {
             {/* ================= ENHANCED VISIT SECTION ================= */}
             <Box sx={{
                 py: { xs: 10, md: 15 },
-                background: "linear-gradient(135deg, #FFF9F0 0%, #FFF3E0 100%)",
+                background: "linear-gradient(135deg, #F8F9FA 0%, #FFF3E0 100%)",
                 position: "relative",
                 overflow: "hidden"
             }}>
@@ -1079,7 +1074,7 @@ const About = () => {
                         left: 0,
                         right: 0,
                         bottom: 0,
-                        backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%237B1E1E' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+                        backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234A6FA5' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
                     }}
                 />
 
@@ -1123,7 +1118,7 @@ const About = () => {
                                             p: 5,
                                             borderRadius: 4,
                                             backgroundColor: "white",
-                                            boxShadow: "0 30px 60px rgba(123, 30, 30, 0.1)",
+                                            boxShadow: "0 30px 60px rgba(74, 111, 165, 0.1)",
                                             position: "relative",
                                             overflow: "hidden"
                                         }}
@@ -1136,7 +1131,7 @@ const About = () => {
                                                 left: 0,
                                                 right: 0,
                                                 height: 6,
-                                                background: "linear-gradient(90deg, #7B1E1E, #F4B400)"
+                                                background: "linear-gradient(90deg, #4A6FA5, #F4B400)"
                                             }}
                                         />
 
@@ -1171,7 +1166,7 @@ const About = () => {
                                                     <Typography variant="h6" fontWeight="bold" color="primary.main">
                                                         Address
                                                     </Typography>
-                                                    <Typography sx={{ mt: 1 }}>
+                                                    <Typography sx={{ mt: 1, color: "text.secondary" }}>
                                                         Ekankutiya Road, Spiritual Nagar<br />
                                                         Near Divine River, Varanasi<br />
                                                         Uttar Pradesh 221001
@@ -1188,7 +1183,7 @@ const About = () => {
                                                     <Avatar
                                                         sx={{
                                                             backgroundColor: "secondary.main",
-                                                            color: "white"
+                                                            color: "text.primary"
                                                         }}
                                                     >
                                                         <ScheduleIcon />
@@ -1199,10 +1194,10 @@ const About = () => {
                                                         Temple Timings
                                                     </Typography>
                                                     <Box sx={{ mt: 1 }}>
-                                                        <Typography fontWeight="medium">
+                                                        <Typography fontWeight="medium" color="text.primary">
                                                             Morning: 6:00 AM – 12:00 PM
                                                         </Typography>
-                                                        <Typography fontWeight="medium">
+                                                        <Typography fontWeight="medium" color="text.primary">
                                                             Evening: 4:00 PM – 9:00 PM
                                                         </Typography>
                                                         <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
@@ -1232,10 +1227,10 @@ const About = () => {
                                                         Contact Information
                                                     </Typography>
                                                     <Box sx={{ mt: 1 }}>
-                                                        <Typography>
+                                                        <Typography color="text.primary">
                                                             📞 +91 98765 43210
                                                         </Typography>
-                                                        <Typography>
+                                                        <Typography color="text.primary">
                                                             📧 info@ekankutiyamandir.org
                                                         </Typography>
                                                         <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
@@ -1247,7 +1242,7 @@ const About = () => {
                                         </Stack>
 
                                         <motion.div
-                                            whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(123, 30, 30, 0.3)" }}
+                                            whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(74, 111, 165, 0.3)" }}
                                             whileTap={{ scale: 0.95 }}
                                             style={{ marginTop: 30 }}
                                         >
@@ -1259,7 +1254,7 @@ const About = () => {
                                                 endIcon={<ArrowForwardIcon />}
                                                 sx={{
                                                     py: 2,
-                                                    borderRadius: 50,
+                                                    borderRadius: 2,
                                                     fontSize: "1.1rem",
                                                     fontWeight: "bold"
                                                 }}
@@ -1325,7 +1320,7 @@ const About = () => {
                                                 label="Weekly Satsangs"
                                                 sx={{
                                                     backgroundColor: "rgba(244, 180, 0, 0.9)",
-                                                    color: "white",
+                                                    color: "text.primary",
                                                     fontWeight: "bold"
                                                 }}
                                             />
@@ -1364,7 +1359,7 @@ const About = () => {
                                             justifyContent: "center"
                                         }}
                                     >
-                                        <TempleIcon sx={{ fontSize: 30, color: "white" }} />
+                                        <TempleIcon sx={{ fontSize: 30, color: "text.primary" }} />
                                     </motion.div>
                                 </Box>
                             </AnimatedSection>
@@ -1378,22 +1373,26 @@ const About = () => {
                                 {
                                     title: "Accommodation",
                                     desc: "Peaceful rooms for devotees with all basic amenities",
-                                    icon: "🏨"
+                                    icon: "🏨",
+                                    color: "#4A6FA5"
                                 },
                                 {
                                     title: "Free Prasad",
                                     desc: "Daily distribution of blessed food to all visitors",
-                                    icon: "🍛"
+                                    icon: "🍛",
+                                    color: "#3A7D34"
                                 },
                                 {
                                     title: "Library",
                                     desc: "Spiritual books and scriptures available for study",
-                                    icon: "📚"
+                                    icon: "📚",
+                                    color: "#F4B400"
                                 },
                                 {
                                     title: "Parking",
                                     desc: "Safe and secure parking space available",
-                                    icon: "🅿️"
+                                    icon: "🅿️",
+                                    color: "#2A4A7A"
                                 }
                             ].map((feature, index) => (
                                 <Grid size={{ xs: 12, md: 3 }} key={index}>
@@ -1407,14 +1406,15 @@ const About = () => {
                                                 textAlign: "center",
                                                 borderRadius: 3,
                                                 backgroundColor: "white",
-                                                border: "1px solid rgba(123, 30, 30, 0.1)",
-                                                height: "100%"
+                                                border: "1px solid rgba(74, 111, 165, 0.1)",
+                                                height: "100%",
+                                                borderTop: `4px solid ${feature.color}`
                                             }}
                                         >
                                             <Typography variant="h2" sx={{ mb: 2 }}>
                                                 {feature.icon}
                                             </Typography>
-                                            <Typography variant="h6" fontWeight="bold" color="primary.main" sx={{ mb: 1 }}>
+                                            <Typography variant="h6" fontWeight="bold" color={feature.color} sx={{ mb: 1 }}>
                                                 {feature.title}
                                             </Typography>
                                             <Typography variant="body2" color="text.secondary">
@@ -1456,7 +1456,7 @@ const About = () => {
                             position: "absolute",
                             width: Math.random() * 15 + 5,
                             height: Math.random() * 15 + 5,
-                            backgroundColor: i % 2 === 0 ? "#7B1E1E" : "#FFFFFF",
+                            backgroundColor: i % 2 === 0 ? "#4A6FA5" : "#FFFFFF",
                             borderRadius: "50%",
                             top: `${Math.random() * 100}%`,
                             left: `${Math.random() * 100}%`,
@@ -1488,10 +1488,10 @@ const About = () => {
                                     mx: "auto",
                                     mb: 4,
                                     backgroundColor: "primary.main",
-                                    boxShadow: "0 20px 40px rgba(123, 30, 30, 0.4)"
+                                    boxShadow: "0 20px 40px rgba(74, 111, 165, 0.4)"
                                 }}
                             >
-                                <HeartIcon sx={{ fontSize: 60 }} />
+                                <HeartIcon sx={{ fontSize: 60, color: "white" }} />
                             </Avatar>
                         </motion.div>
 
@@ -1499,7 +1499,7 @@ const About = () => {
                             variant="h2"
                             sx={{
                                 fontWeight: 800,
-                                color: "#7B1E1E",
+                                color: "#4A6FA5",
                                 fontSize: { xs: "2.5rem", md: "3.5rem" },
                                 mb: 3,
                                 textShadow: "2px 2px 4px rgba(255,255,255,0.5)"
@@ -1511,7 +1511,7 @@ const About = () => {
                         <Typography
                             variant="h4"
                             sx={{
-                                color: "rgba(123, 30, 30, 0.9)",
+                                color: "rgba(74, 111, 165, 0.9)",
                                 mb: 5,
                                 maxWidth: 700,
                                 mx: "auto",
@@ -1533,7 +1533,7 @@ const About = () => {
                                 variants={scaleIn}
                                 whileHover={{
                                     scale: 1.1,
-                                    boxShadow: "0 25px 50px rgba(123, 30, 30, 0.4)"
+                                    boxShadow: "0 25px 50px rgba(74, 111, 165, 0.4)"
                                 }}
                                 whileTap={{ scale: 0.95 }}
                             >
@@ -1546,7 +1546,7 @@ const About = () => {
                                         px: 6,
                                         py: 2,
                                         fontSize: "1.2rem",
-                                        borderRadius: 50,
+                                        borderRadius: 2,
                                         fontWeight: "bold",
                                         minWidth: 250
                                     }}
@@ -1559,7 +1559,7 @@ const About = () => {
                                 variants={scaleIn}
                                 whileHover={{
                                     scale: 1.1,
-                                    boxShadow: "0 25px 50px rgba(123, 30, 30, 0.4)"
+                                    boxShadow: "0 25px 50px rgba(74, 111, 165, 0.4)"
                                 }}
                                 whileTap={{ scale: 0.95 }}
                             >
@@ -1572,12 +1572,13 @@ const About = () => {
                                         px: 6,
                                         py: 2,
                                         fontSize: "1.2rem",
-                                        borderRadius: 50,
+                                        borderRadius: 2,
                                         fontWeight: "bold",
                                         borderWidth: 3,
                                         "&:hover": { borderWidth: 3 },
                                         minWidth: 250,
-                                        backgroundColor: "rgba(255,255,255,0.9)"
+                                        backgroundColor: "rgba(255,255,255,0.9)",
+                                        color: "primary.main"
                                     }}
                                 >
                                     Make a Donation
@@ -1590,11 +1591,12 @@ const About = () => {
                         <Typography
                             variant="h6"
                             sx={{
-                                color: "#7B1E1E",
+                                color: "#4A6FA5",
                                 fontStyle: "italic",
                                 mt: 6,
                                 maxWidth: 600,
-                                mx: "auto"
+                                mx: "auto",
+                                fontWeight: 500
                             }}
                         >
                             "Your support helps us continue our spiritual mission and serve the community"
@@ -1605,17 +1607,5 @@ const About = () => {
         </Box>
     );
 };
-
-// Custom Quote Icon component
-const QuoteIcon = ({ sx }) => (
-    <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        fill="currentColor"
-        sx={{ width: 24, height: 24, ...sx }}
-    >
-        <path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z" />
-    </svg>
-);
 
 export default About;

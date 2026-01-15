@@ -120,7 +120,7 @@ const Home = () => {
                 transition={{ duration: 1 }}
                 sx={{
                     minHeight: { xs: "70vh", md: "90vh" },
-                    background: `linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url(${heroImg})`,
+                    background: `linear-gradient(rgba(74, 111, 165, 0.3), rgba(42, 74, 122, 0.3)), url(${heroImg})`,
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                     display: "flex",
@@ -161,7 +161,7 @@ const Home = () => {
                         right: "15%",
                         width: 30,
                         height: 30,
-                        backgroundColor: "rgba(123, 30, 30, 0.3)",
+                        backgroundColor: "rgba(74, 111, 165, 0.3)",
                         borderRadius: "50%"
                     }}
                     animate={{
@@ -183,7 +183,8 @@ const Home = () => {
                             sx={{
                                 fontWeight: "bold",
                                 fontSize: { xs: "2rem", md: "3.5rem" },
-                                textShadow: "2px 2px 4px rgba(0,0,0,0.5)"
+                                textShadow: "2px 2px 4px rgba(0,0,0,0.5)",
+                                color: "white"
                             }}
                             component={motion.h3}
                             variants={floatAnimation}
@@ -197,7 +198,8 @@ const Home = () => {
                                 mt: 3,
                                 maxWidth: 600,
                                 mx: "auto",
-                                fontSize: "1.1rem"
+                                fontSize: "1.1rem",
+                                color: "rgba(255,255,255,0.9)"
                             }}
                             component={motion.p}
                             variants={fadeInUp}
@@ -220,7 +222,8 @@ const Home = () => {
                                     px: 6,
                                     py: 1.5,
                                     fontSize: "1.1rem",
-                                    fontWeight: "bold"
+                                    fontWeight: "bold",
+                                    borderRadius: 2
                                 }}
                                 whileHover={{
                                     scale: 1.05,
@@ -228,7 +231,7 @@ const Home = () => {
                                 }}
                                 whileTap={{ scale: 0.95 }}
                             >
-                                Book Accommodation
+                                Book Experience
                             </Button>
                         </motion.div>
                     </Box>
@@ -242,7 +245,7 @@ const Home = () => {
                         variant="h4"
                         fontWeight="bold"
                         textAlign="center"
-                        sx={{ mb: 1 }}
+                        sx={{ mb: 1, color: "primary.main" }}
                     >
                         Mandir Premises
                     </Typography>
@@ -285,7 +288,7 @@ const Home = () => {
                                             transition={{ duration: 0.5 }}
                                         />
                                         <CardContent>
-                                            <Typography fontWeight="bold" textAlign="center">
+                                            <Typography fontWeight="bold" textAlign="center" color="primary.main">
                                                 {i === 0 ? "Main Temple" : i === 1 ? "Prayer Hall" : "Garden Area"}
                                             </Typography>
                                         </CardContent>
@@ -301,7 +304,7 @@ const Home = () => {
             <Box
                 sx={{
                     py: 8,
-                    backgroundColor: "#f8f5f0",
+                    backgroundColor: "#F8F9FA",
                     textAlign: "center",
                     px: { xs: 2, md: 6 },
                     position: "relative",
@@ -315,7 +318,7 @@ const Home = () => {
                         left: 0,
                         width: "100%",
                         height: "100%",
-                        background: "linear-gradient(45deg, transparent 65%, rgba(123, 30, 30, 0.05) 65%, rgba(244, 180, 0, 0.05) 75%, transparent 75%)",
+                        background: "linear-gradient(45deg, transparent 65%, rgba(74, 111, 165, 0.05) 65%, rgba(244, 180, 0, 0.05) 75%, transparent 75%)",
                     }}
                     animate={{
                         x: [0, 100],
@@ -333,7 +336,7 @@ const Home = () => {
                     <Typography
                         variant="h4"
                         fontWeight="bold"
-                        sx={{ position: "relative" }}
+                        sx={{ position: "relative", color: "primary.main" }}
                     >
                         Our Spiritual Mission
                     </Typography>
@@ -347,7 +350,8 @@ const Home = () => {
                             mx: "auto",
                             fontSize: "1.1rem",
                             lineHeight: 1.8,
-                            position: "relative"
+                            position: "relative",
+                            color: "text.secondary"
                         }}
                     >
                         Ekankutiya Mandir Trust is devoted to spiritual growth, peace and
@@ -368,7 +372,9 @@ const Home = () => {
                             sx={{
                                 mt: 4,
                                 px: 4,
+                                py: 1.5,
                                 borderWidth: 2,
+                                borderRadius: 2,
                                 "&:hover": { borderWidth: 2 }
                             }}
                         >
@@ -378,128 +384,11 @@ const Home = () => {
                 </AnimatedSection>
             </Box>
 
-            {/* ================= ACCOMMODATION ================= */}
-            <Box sx={{ py: 8, px: { xs: 2, md: 8 } }}>
-                <AnimatedSection variant={fadeInUp}>
-                    <Typography variant="h4" fontWeight="bold">
-                        Accommodation
-                    </Typography>
-                    <Typography sx={{ mt: 1, maxWidth: 600, mb: 2 }}>
-                        Clean, peaceful and affordable rooms for devotees.
-                    </Typography>
-                </AnimatedSection>
-
-                <AnimatedSection variant={staggerContainer}>
-                    <Grid container spacing={4} sx={{ mt: 1 }}>
-                        {[
-                            { img: room1, title: "Standard Room", price: "₹500 / Night", features: ["Basic Amenities", "Peaceful Environment", "Attached Bathroom"] },
-                            { img: room2, title: "Deluxe Room", price: "₹1000 / Night", features: ["Premium Amenities", "AC Available", "Garden View"] },
-                        ].map((room, index) => (
-                            <Grid size={{ xs: 12, md: 6 }} key={room.title}>
-                                <motion.div
-                                    variants={index % 2 === 0 ? slideInLeft : slideInRight}
-                                    whileHover={{
-                                        y: -10,
-                                        transition: { duration: 0.3 }
-                                    }}
-                                >
-                                    <Card
-                                        sx={{
-                                            height: "100%",
-                                            display: "flex",
-                                            flexDirection: "column",
-                                            borderRadius: 3,
-                                            overflow: "hidden",
-                                            boxShadow: "0 10px 30px rgba(0,0,0,0.1)"
-                                        }}
-                                    >
-                                        <Box
-                                            component={motion.div}
-                                            sx={{
-                                                width: "100%",
-                                                height: 240,
-                                                overflow: "hidden"
-                                            }}
-                                            whileHover={{ scale: 1.05 }}
-                                            transition={{ duration: 0.5 }}
-                                        >
-                                            <Box
-                                                component="img"
-                                                src={room.img}
-                                                sx={{
-                                                    width: "100%",
-                                                    height: "100%",
-                                                    objectFit: "cover",
-                                                }}
-                                            />
-                                        </Box>
-                                        <CardContent sx={{ flexGrow: 1 }}>
-                                            <Typography variant="h6" fontWeight="bold">
-                                                {room.title}
-                                            </Typography>
-                                            <Typography
-                                                color="primary"
-                                                fontWeight="bold"
-                                                fontSize="1.2rem"
-                                                sx={{ mt: 1 }}
-                                            >
-                                                {room.price}
-                                            </Typography>
-
-                                            <Box sx={{ mt: 2, mb: 3 }}>
-                                                {room.features.map((feature, i) => (
-                                                    <Typography
-                                                        key={i}
-                                                        sx={{
-                                                            display: "flex",
-                                                            alignItems: "center",
-                                                            mt: 0.5
-                                                        }}
-                                                    >
-                                                        <Box
-                                                            component="span"
-                                                            sx={{
-                                                                width: 6,
-                                                                height: 6,
-                                                                backgroundColor: "primary.main",
-                                                                borderRadius: "50%",
-                                                                mr: 1
-                                                            }}
-                                                        />
-                                                        {feature}
-                                                    </Typography>
-                                                ))}
-                                            </Box>
-
-                                            <motion.div
-                                                whileHover={{ scale: 1.05 }}
-                                                whileTap={{ scale: 0.95 }}
-                                            >
-                                                <Button
-                                                    variant="contained"
-                                                    fullWidth
-                                                    sx={{
-                                                        mt: 1,
-                                                        py: 1.2
-                                                    }}
-                                                >
-                                                    Book Now
-                                                </Button>
-                                            </motion.div>
-                                        </CardContent>
-                                    </Card>
-                                </motion.div>
-                            </Grid>
-                        ))}
-                    </Grid>
-                </AnimatedSection>
-            </Box>
-
             {/* ================= DARSHAN INFO ================= */}
             <Box
                 sx={{
                     py: 8,
-                    backgroundColor: "#fff8f0",
+                    backgroundColor: "#FFF9F0",
                     textAlign: "center",
                     px: 2,
                     position: "relative",
@@ -512,7 +401,7 @@ const Home = () => {
                         width: 200,
                         height: 200,
                         borderRadius: "50%",
-                        border: "2px dashed rgba(123, 30, 30, 0.1)",
+                        border: "2px dashed rgba(74, 111, 165, 0.1)",
                         top: "50%",
                         left: "10%"
                     }}
@@ -535,7 +424,7 @@ const Home = () => {
                 />
 
                 <AnimatedSection variant={fadeInUp}>
-                    <Typography variant="h4" fontWeight="bold" sx={{ position: "relative" }}>
+                    <Typography variant="h4" fontWeight="bold" sx={{ position: "relative", color: "primary.main" }}>
                         Darshan Timings
                     </Typography>
                 </AnimatedSection>
@@ -543,7 +432,7 @@ const Home = () => {
                 <AnimatedSection variant={staggerContainer} delay={0.2}>
                     <Box sx={{ mt: 4, maxWidth: 900, mx: "auto", position: "relative" }}>
                         <Stack
-                            direction={{ xs: "column", md: "row" }}   // xs = column, md+ = row
+                            direction={{ xs: "column", md: "row" }}
                             spacing={3}
                             justifyContent="center"
                             alignItems="stretch"
@@ -559,15 +448,17 @@ const Home = () => {
                                         py: 3,
                                         px: 3,
                                         borderRadius: 3,
-                                        backgroundColor: "rgba(255,255,255,0.9)",
+                                        backgroundColor: "white",
                                         boxShadow: "0 5px 20px rgba(0,0,0,0.08)",
-                                        width: "100%",               // xs = 12
+                                        width: "100%",
+                                        borderTop: "4px solid",
+                                        borderColor: "primary.main"
                                     }}
                                 >
-                                    <Typography variant="h5" color="primary" fontWeight="bold">
+                                    <Typography variant="h5" color="primary.main" fontWeight="bold">
                                         Morning Darshan
                                     </Typography>
-                                    <Typography variant="h6" sx={{ mt: 1 }}>
+                                    <Typography variant="h6" sx={{ mt: 1, color: "text.primary" }}>
                                         6:00 AM – 12:00 PM
                                     </Typography>
                                     <Typography color="text.secondary" sx={{ mt: 1 }}>
@@ -587,15 +478,17 @@ const Home = () => {
                                         py: 3,
                                         px: 3,
                                         borderRadius: 3,
-                                        backgroundColor: "rgba(255,255,255,0.9)",
+                                        backgroundColor: "white",
                                         boxShadow: "0 5px 20px rgba(0,0,0,0.08)",
-                                        width: "100%",               // xs = 12
+                                        width: "100%",
+                                        borderTop: "4px solid",
+                                        borderColor: "secondary.main"
                                     }}
                                 >
-                                    <Typography variant="h5" color="primary" fontWeight="bold">
+                                    <Typography variant="h5" color="secondary.main" fontWeight="bold">
                                         Evening Darshan
                                     </Typography>
-                                    <Typography variant="h6" sx={{ mt: 1 }}>
+                                    <Typography variant="h6" sx={{ mt: 1, color: "text.primary" }}>
                                         4:00 PM – 9:00 PM
                                     </Typography>
                                     <Typography color="text.secondary" sx={{ mt: 1 }}>
@@ -605,11 +498,10 @@ const Home = () => {
                             </motion.div>
                         </Stack>
                     </Box>
-
                 </AnimatedSection>
 
                 <AnimatedSection variant={fadeInUp} delay={0.4}>
-                    <Typography sx={{ mt: 4, fontStyle: "italic", position: "relative" }}>
+                    <Typography sx={{ mt: 4, fontStyle: "italic", position: "relative", color: "text.secondary" }}>
                         Special Puja arrangements available on request
                     </Typography>
                 </AnimatedSection>
@@ -619,7 +511,7 @@ const Home = () => {
             <Box
                 sx={{
                     py: 10,
-                    background: "linear-gradient(135deg, #7B1E1E 0%, #9D2C2C 50%, #F4B400 100%)",
+                    background: "linear-gradient(135deg, #4A6FA5 0%, #2A4A7A 50%, #F4B400 100%)",
                     color: "#fff",
                     textAlign: "center",
                     px: 2,
@@ -655,7 +547,8 @@ const Home = () => {
                         fontWeight="bold"
                         sx={{
                             textShadow: "2px 2px 4px rgba(0,0,0,0.3)",
-                            position: "relative"
+                            position: "relative",
+                            color: "white"
                         }}
                     >
                         Visit Ekankutiya Mandir Trust
@@ -669,7 +562,8 @@ const Home = () => {
                             fontSize: "1.2rem",
                             maxWidth: 600,
                             mx: "auto",
-                            position: "relative"
+                            position: "relative",
+                            color: "rgba(255,255,255,0.9)"
                         }}
                     >
                         Experience peace, devotion and spiritual bliss in our sacred space.
@@ -693,7 +587,7 @@ const Home = () => {
                                 py: 1.8,
                                 fontSize: "1.1rem",
                                 fontWeight: "bold",
-                                borderRadius: 50
+                                borderRadius: 2
                             }}
                         >
                             Plan Your Visit
@@ -702,7 +596,7 @@ const Home = () => {
                 </AnimatedSection>
 
                 <AnimatedSection variant={fadeInUp} delay={0.6}>
-                    <Typography sx={{ mt: 4, opacity: 0.9, position: "relative" }}>
+                    <Typography sx={{ mt: 4, opacity: 0.9, position: "relative", color: "rgba(255,255,255,0.8)" }}>
                         Open all days • Free entry • Donations welcome
                     </Typography>
                 </AnimatedSection>

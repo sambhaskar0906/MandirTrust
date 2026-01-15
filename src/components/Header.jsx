@@ -16,8 +16,8 @@ import { Link, useLocation } from "react-router-dom";
 const navItems = [
     { label: "HOME", path: "/" },
     { label: "ABOUT", path: "/about" },
-    { label: "SERVICES", path: "/services" },
-    { label: "ACCOMMODATION", path: "/accommodation" },
+    { label: "EXPERIENCE", path: "/experience" },
+    { label: "SOCIAL SERVICES", path: "/services" },
     { label: "CONTACT", path: "/contact" },
 ];
 
@@ -28,11 +28,11 @@ const Header = () => {
     return (
         <>
             <AppBar position="sticky" elevation={0}>
-                {/* TOP BAR */}
                 <Toolbar
                     sx={{
                         justifyContent: "space-between",
                         alignItems: "center",
+                        px: { xs: 2, md: 4 },
                     }}
                 >
                     {/* LEFT - TRUST NAME */}
@@ -42,12 +42,12 @@ const Header = () => {
                             sx={{
                                 fontWeight: "bold",
                                 letterSpacing: 1,
+                                color: "white",
                             }}
                         >
                             Ekankutiya Mandir Trust
                         </Typography>
 
-                        {/* Divider only on desktop */}
                         <Divider
                             sx={{
                                 width: 90,
@@ -74,7 +74,7 @@ const Header = () => {
                                     color:
                                         location.pathname === item.path
                                             ? "secondary.main"
-                                            : "#fff",
+                                            : "rgba(255,255,255,0.9)",
                                     fontWeight: 600,
                                     borderBottom:
                                         location.pathname === item.path
@@ -82,6 +82,9 @@ const Header = () => {
                                             : "none",
                                     borderColor: "secondary.main",
                                     borderRadius: 0,
+                                    "&:hover": {
+                                        color: "secondary.light",
+                                    },
                                 }}
                             >
                                 {item.label}
@@ -105,13 +108,14 @@ const Header = () => {
                 <Box sx={{ width: 260 }}>
                     <Box
                         sx={{
-                            backgroundColor: "primary.main",
+                            background: 'linear-gradient(135deg, #4A6FA5 0%, #2A4A7A 100%)',
                             color: "#fff",
                             textAlign: "center",
-                            py: 2,
+                            py: 3,
+                            px: 2,
                         }}
                     >
-                        <Typography fontWeight="bold">
+                        <Typography fontWeight="bold" variant="h6">
                             Ekankutiya Mandir Trust
                         </Typography>
                     </Box>
@@ -126,12 +130,19 @@ const Header = () => {
                             sx={{
                                 justifyContent: "flex-start",
                                 px: 3,
-                                py: 1.5,
+                                py: 2,
                                 fontWeight: 600,
                                 color:
                                     location.pathname === item.path
                                         ? "secondary.main"
                                         : "text.primary",
+                                borderLeft: location.pathname === item.path
+                                    ? "4px solid"
+                                    : "none",
+                                borderColor: "secondary.main",
+                                backgroundColor: location.pathname === item.path
+                                    ? "rgba(244, 180, 0, 0.05)"
+                                    : "transparent",
                             }}
                         >
                             {item.label}

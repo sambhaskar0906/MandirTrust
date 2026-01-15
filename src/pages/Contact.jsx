@@ -44,25 +44,25 @@ const Contact = () => {
             icon: <LocationOn sx={{ fontSize: 40 }} />,
             title: 'Visit Us',
             details: ['Ekankutiya Road, Spiritual Nagar', 'Varanasi, Uttar Pradesh 221001'],
-            color: '#7B1E1E'
+            color: '#4A6FA5'
         },
         {
             icon: <Phone sx={{ fontSize: 40 }} />,
             title: 'Call Us',
             details: ['+91 98765 43210', '+91 87654 32109'],
-            color: '#9D2C2C'
+            color: '#3A7D34'
         },
         {
             icon: <Email sx={{ fontSize: 40 }} />,
             title: 'Email Us',
             details: ['info@ekankutiyamandir.org', 'support@ekankutiyamandir.org'],
-            color: '#C44536'
+            color: '#F4B400'
         },
         {
             icon: <AccessTime sx={{ fontSize: 40 }} />,
             title: 'Temple Hours',
             details: ['6:00 AM - 12:00 PM', '4:00 PM - 9:00 PM'],
-            color: '#F4B400'
+            color: '#2A4A7A'
         }
     ];
 
@@ -79,7 +79,7 @@ const Contact = () => {
                 sx={{
                     minHeight: '60vh',
                     background: `
-                        linear-gradient(rgba(123, 30, 30, 0.9), rgba(244, 180, 0, 0.4)),
+                        linear-gradient(rgba(74, 111, 165, 0.9), rgba(244, 180, 0, 0.4)),
                         url('https://images.unsplash.com/photo-1580137189272-c9379f8864fd?q=80&w=2070')`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
@@ -123,7 +123,8 @@ const Contact = () => {
                                 fontWeight: 800,
                                 fontSize: { xs: '2.5rem', md: '4rem' },
                                 mb: 2,
-                                textShadow: '2px 2px 8px rgba(0,0,0,0.3)'
+                                textShadow: '2px 2px 8px rgba(0,0,0,0.3)',
+                                color: 'white'
                             }}
                         >
                             Get in Touch
@@ -134,7 +135,8 @@ const Contact = () => {
                                 fontWeight: 300,
                                 maxWidth: 600,
                                 mb: 4,
-                                opacity: 0.9
+                                opacity: 0.9,
+                                color: 'rgba(255,255,255,0.9)'
                             }}
                         >
                             Connect with us for spiritual guidance, service bookings, or any inquiries
@@ -147,7 +149,10 @@ const Contact = () => {
                                 color: 'white',
                                 fontSize: '1.1rem',
                                 py: 2,
-                                px: 3
+                                px: 3,
+                                '& .MuiChip-icon': {
+                                    color: '#F4B400'
+                                }
                             }}
                         />
                     </motion.div>
@@ -155,7 +160,7 @@ const Contact = () => {
             </Box>
 
             {/* Contact Information Cards */}
-            <Box sx={{ py: 10, backgroundColor: '#FFF9F0' }}>
+            <Box sx={{ py: 10, backgroundColor: '#F8F9FA' }}>
                 <Container maxWidth="lg">
                     <Typography
                         variant="h2"
@@ -163,7 +168,7 @@ const Contact = () => {
                             fontWeight: 800,
                             textAlign: 'center',
                             mb: 6,
-                            color: '#7B1E1E'
+                            color: '#4A6FA5'
                         }}
                     >
                         Contact Information
@@ -229,7 +234,10 @@ const Contact = () => {
                                                 sx={{
                                                     mt: 2,
                                                     backgroundColor: info.color,
-                                                    '&:hover': { backgroundColor: info.color }
+                                                    '&:hover': {
+                                                        backgroundColor: info.color,
+                                                        opacity: 0.9
+                                                    }
                                                 }}
                                             >
                                                 Call Now
@@ -260,7 +268,8 @@ const Contact = () => {
                                         p: 4,
                                         borderRadius: 3,
                                         boxShadow: '0 20px 40px rgba(0,0,0,0.1)',
-                                        border: '1px solid rgba(123, 30, 30, 0.1)'
+                                        border: '1px solid rgba(74, 111, 165, 0.1)',
+                                        backgroundColor: 'white'
                                     }}
                                 >
                                     <Typography
@@ -268,7 +277,7 @@ const Contact = () => {
                                         sx={{
                                             fontWeight: 700,
                                             mb: 1,
-                                            color: '#7B1E1E'
+                                            color: '#4A6FA5'
                                         }}
                                     >
                                         Send Us a Message
@@ -351,7 +360,8 @@ const Contact = () => {
                                                         sx={{
                                                             py: 1.5,
                                                             fontSize: '1.1rem',
-                                                            borderRadius: 2
+                                                            borderRadius: 2,
+                                                            background: 'linear-gradient(135deg, #4A6FA5 0%, #6B8DC3 100%)'
                                                         }}
                                                     >
                                                         Send Message
@@ -365,7 +375,7 @@ const Contact = () => {
 
                                     {/* Social Media Links */}
                                     <Box>
-                                        <Typography variant="h6" fontWeight="bold" sx={{ mb: 3 }}>
+                                        <Typography variant="h6" fontWeight="bold" sx={{ mb: 3, color: '#4A6FA5' }}>
                                             Connect on Social Media
                                         </Typography>
                                         <Stack direction="row" spacing={2}>
@@ -411,7 +421,8 @@ const Contact = () => {
                                             flex: 1,
                                             borderRadius: 3,
                                             overflow: 'hidden',
-                                            boxShadow: '0 20px 40px rgba(0,0,0,0.1)'
+                                            boxShadow: '0 20px 40px rgba(0,0,0,0.1)',
+                                            backgroundColor: 'white'
                                         }}
                                     >
                                         <Box
@@ -430,7 +441,7 @@ const Contact = () => {
                                                     left: 0,
                                                     right: 0,
                                                     bottom: 0,
-                                                    background: 'linear-gradient(rgba(123, 30, 30, 0.1), rgba(244, 180, 0, 0.1))'
+                                                    background: 'linear-gradient(rgba(74, 111, 165, 0.1), rgba(244, 180, 0, 0.1))'
                                                 }}
                                             />
                                             <Box
@@ -441,14 +452,15 @@ const Contact = () => {
                                                     backgroundColor: 'white',
                                                     p: 3,
                                                     borderRadius: 2,
-                                                    maxWidth: 300
+                                                    maxWidth: 300,
+                                                    boxShadow: '0 4px 12px rgba(0,0,0,0.1)'
                                                 }}
                                             >
-                                                <Typography variant="h6" fontWeight="bold" color="#7B1E1E">
+                                                <Typography variant="h6" fontWeight="bold" color="#4A6FA5">
                                                     <Place sx={{ verticalAlign: 'middle', mr: 1 }} />
                                                     Our Location
                                                 </Typography>
-                                                <Typography variant="body2" sx={{ mt: 1 }}>
+                                                <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
                                                     Easily accessible from all parts of Varanasi
                                                 </Typography>
                                             </Box>
@@ -458,7 +470,15 @@ const Contact = () => {
                                                 variant="outlined"
                                                 color="primary"
                                                 fullWidth
-                                                sx={{ borderRadius: 2 }}
+                                                sx={{
+                                                    borderRadius: 2,
+                                                    borderColor: '#4A6FA5',
+                                                    color: '#4A6FA5',
+                                                    '&:hover': {
+                                                        borderColor: '#2A4A7A',
+                                                        backgroundColor: 'rgba(74, 111, 165, 0.04)'
+                                                    }
+                                                }}
                                             >
                                                 Get Directions
                                             </Button>
@@ -474,45 +494,54 @@ const Contact = () => {
                                             border: '2px solid #F4B400'
                                         }}
                                     >
-                                        <Typography variant="h5" fontWeight="bold" sx={{ mb: 3, color: '#7B1E1E' }}>
+                                        <Typography variant="h5" fontWeight="bold" sx={{ mb: 3, color: '#4A6FA5' }}>
                                             Quick Contact
                                         </Typography>
                                         <Stack spacing={3}>
                                             <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                                                <Avatar sx={{ bgcolor: '#7B1E1E' }}>
+                                                <Avatar sx={{
+                                                    bgcolor: '#4A6FA5',
+                                                    color: 'white'
+                                                }}>
                                                     <PhoneInTalk />
                                                 </Avatar>
                                                 <Box>
                                                     <Typography variant="body2" color="text.secondary">
                                                         Emergency Contact
                                                     </Typography>
-                                                    <Typography variant="h6" fontWeight="bold">
+                                                    <Typography variant="h6" fontWeight="bold" color="#4A6FA5">
                                                         +91 98765 43210
                                                     </Typography>
                                                 </Box>
                                             </Box>
                                             <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                                                <Avatar sx={{ bgcolor: '#9D2C2C' }}>
+                                                <Avatar sx={{
+                                                    bgcolor: '#3A7D34',
+                                                    color: 'white'
+                                                }}>
                                                     <MailOutline />
                                                 </Avatar>
                                                 <Box>
                                                     <Typography variant="body2" color="text.secondary">
                                                         For Puja Bookings
                                                     </Typography>
-                                                    <Typography variant="h6" fontWeight="bold">
+                                                    <Typography variant="h6" fontWeight="bold" color="#3A7D34">
                                                         puja@ekankutiyamandir.org
                                                     </Typography>
                                                 </Box>
                                             </Box>
                                             <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                                                <Avatar sx={{ bgcolor: '#F4B400' }}>
+                                                <Avatar sx={{
+                                                    bgcolor: '#F4B400',
+                                                    color: '#2C3E50'
+                                                }}>
                                                     <Schedule />
                                                 </Avatar>
                                                 <Box>
                                                     <Typography variant="body2" color="text.secondary">
                                                         Office Hours
                                                     </Typography>
-                                                    <Typography variant="h6" fontWeight="bold">
+                                                    <Typography variant="h6" fontWeight="bold" color="#F4B400">
                                                         9:00 AM - 6:00 PM
                                                     </Typography>
                                                 </Box>
@@ -527,14 +556,15 @@ const Contact = () => {
             </Box>
 
             {/* FAQ/Help Section */}
-            <Box sx={{ py: 10, backgroundColor: '#7B1E1E', color: 'white' }}>
+            <Box sx={{ py: 10, backgroundColor: '#4A6FA5', color: 'white' }}>
                 <Container maxWidth="lg">
                     <Typography
                         variant="h2"
                         sx={{
                             fontWeight: 800,
                             textAlign: 'center',
-                            mb: 6
+                            mb: 6,
+                            color: 'white'
                         }}
                     >
                         Frequently Asked Questions
@@ -571,7 +601,8 @@ const Contact = () => {
                                             p: 3,
                                             backgroundColor: 'rgba(255,255,255,0.1)',
                                             borderRadius: 2,
-                                            backdropFilter: 'blur(10px)'
+                                            backdropFilter: 'blur(10px)',
+                                            border: '1px solid rgba(255,255,255,0.2)'
                                         }}
                                     >
                                         <Typography variant="h6" fontWeight="bold" sx={{ mb: 2 }}>
@@ -589,7 +620,7 @@ const Contact = () => {
             </Box>
 
             {/* Final CTA */}
-            <Box sx={{ py: 10, textAlign: 'center' }}>
+            <Box sx={{ py: 10, textAlign: 'center', backgroundColor: '#F8F9FA' }}>
                 <Container maxWidth="md">
                     <motion.div
                         initial={{ scale: 0.9, opacity: 0 }}
@@ -603,12 +634,13 @@ const Contact = () => {
                                 height: 100,
                                 mx: 'auto',
                                 mb: 4,
-                                backgroundColor: '#F4B400'
+                                backgroundColor: '#F4B400',
+                                color: '#2C3E50'
                             }}
                         >
                             <TempleBuddhist sx={{ fontSize: 50 }} />
                         </Avatar>
-                        <Typography variant="h2" sx={{ fontWeight: 800, mb: 3, color: '#7B1E1E' }}>
+                        <Typography variant="h2" sx={{ fontWeight: 800, mb: 3, color: '#4A6FA5' }}>
                             Visit Us Today
                         </Typography>
                         <Typography variant="h5" sx={{ mb: 5, color: 'text.secondary' }}>
@@ -620,7 +652,12 @@ const Contact = () => {
                                     variant="contained"
                                     color="primary"
                                     size="large"
-                                    sx={{ px: 6, py: 2, borderRadius: 50 }}
+                                    sx={{
+                                        px: 6,
+                                        py: 2,
+                                        borderRadius: 2,
+                                        background: 'linear-gradient(135deg, #4A6FA5 0%, #6B8DC3 100%)'
+                                    }}
                                 >
                                     Plan Your Visit
                                 </Button>
@@ -630,7 +667,17 @@ const Contact = () => {
                                     variant="outlined"
                                     color="primary"
                                     size="large"
-                                    sx={{ px: 6, py: 2, borderRadius: 50 }}
+                                    sx={{
+                                        px: 6,
+                                        py: 2,
+                                        borderRadius: 2,
+                                        borderColor: '#4A6FA5',
+                                        color: '#4A6FA5',
+                                        '&:hover': {
+                                            borderColor: '#2A4A7A',
+                                            backgroundColor: 'rgba(74, 111, 165, 0.04)'
+                                        }
+                                    }}
                                 >
                                     Download Brochure
                                 </Button>
